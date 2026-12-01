@@ -1,8 +1,8 @@
 {
   "producto": "la-esquina",
-  "version": 8,
+  "version": 9,
   "exe": "CajaLaEsquina.exe",
-  "sha256": "810ffdd7ba7a27e9093d6b38e02d349da4cc3c55608507b5e6b04ddbed22e543",
-  "notas": "Versión 8: la venta de una mesa va a nombre de la encargada que cobra; los avisos sin supervisor les llegan a los dueños; sin turno no se abren mesas y las que quedaron abiertas pasan solas al turno con su fecha; otra cuenta de una mesa sin cobrar se pide al dueño. Además: una mesa cobrada ya no se puede tocar desde el celular, Cobrar avisa si la mesa cambió, se movió o se canceló, Mover mesa lleva la cuenta impresa, el descuento y el QR, y cancelar o destrabar no borra lo que se cargó en el medio.",
-  "tag": "v8"
+  "sha256": "9d9e3233e8805d792e5b6a3ac5f1a27c248157e6fd7e34e484267e4506c832b7",
+  "notas": "Mesa con la cuenta impresa: ya no acepta más pedidos, se cobra y se abre de nuevo. Encargadas que no piden autorización (Configuración > Controles de la caja). Si lo contado al abrir o cerrar el turno es muy distinto, pregunta si está bien escrito. Factura: medios que se facturan siempre.",
+  "tag": "v9"
 }
